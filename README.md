@@ -1,2 +1,2 @@
 # homebrew-tap
-Homebrew tap for Yuriy Hanysh CLI tools
+Homebrew tap for CLI tools
